@@ -14,7 +14,7 @@ Nous avons opté pour ShadCN, une librairie que nous avions déjà utilisée par
 
 Enfin, pour le backend, nous avons choisi Node.js, qui offre la possibilité de développer rapidement une API légère et performante. Cette technologie nous a permis d'assurer une communication fluide entre le frontend et la base de données.
 
-### Utilisation de l’IA au sein du projet
+## Utilisation de l’IA au sein du projet
 
 L’intelligence artificielle a joué un rôle d’assistance dans ce projet, notamment à travers deux outils majeurs : **GitHub Copilot** et **ChatGPT**. Certains membres de l’équipe ont utilisé **GitHub Copilot** pour bénéficier d’une autocomplétion intelligente lors de l’écriture du code. Cet outil a permis d'accélérer le développement en suggérant des blocs de code cohérents en fonction du contexte, tout en aidant à respecter les bonnes pratiques de programmation.
 
