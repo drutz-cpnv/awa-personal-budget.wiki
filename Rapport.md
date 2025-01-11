@@ -28,6 +28,9 @@ Une section de transactions permet de consulter toutes les opérations effectué
 
 Sur chaque page, un bouton permet d'ajouter une transaction, ce qui ouvre un formulaire pour saisir les informations nécessaires.
 
+# **Flux de l'information**
+![diagram](https://github.com/drutz-cpnv/awa-personal-budget/blob/develop/doc/flux.png?raw=true)
+
 # **Conclusion**
 
 Pour résumer, cette application permet de gérer facilement son budget au quotidien. Elle offre une interface claire et simple grâce à des technologies comme **Vue.js**, **ShadCN** et **Node.js**. Les principales fonctionnalités, telles que la visualisation des revenus et dépenses, l’ajout de transactions et le filtrage par catégories, permettent aux utilisateurs de suivre leurs finances de manière efficace.
